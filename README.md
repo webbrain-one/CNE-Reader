@@ -1,3 +1,5 @@
+
+
 <img src="https://github.com/BALK-03/OCR/assets/145299162/5d580b38-8561-4e59-a8bc-b5c453a8aadf" width="900">
 
 
@@ -46,13 +48,4 @@ If you only intend to use the model, download requirements.txt and upload it to 
 	
 [TensorFlow Lite Object Detection](https://github.com/EdjeElectronics/TensorFlow-Lite-Object-Detection-on-Android-and-Raspberry-Pi)
 	
-[Colah](https://colah.github.io/)
-
-
-
-
-
-
-
-
-
+[Olah](https://colah.github.io/)
